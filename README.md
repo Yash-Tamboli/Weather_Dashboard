@@ -1,5 +1,7 @@
 # React Weather Dashboard
 
+**Live Demo:** [View the Weather Dashboard Here](https://weather-dashboard-gold-delta.vercel.app/)
+
 A responsive weather dashboard built with React and Vite that fetches real-time data and a 5-day forecast from the OpenWeather API.
 
 ## Features

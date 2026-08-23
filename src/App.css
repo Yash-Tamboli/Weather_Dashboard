@@ -17,10 +17,10 @@ body {
 
 .dashboard-container {
   width: 100%;
-  max-width: 520px;
+  max-width: 700px;
   background: #1e293b;
-  border-radius: 12px;
-  padding: 2rem;
+  border-radius: 16px;
+  padding: 3rem;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
 }
 
@@ -30,13 +30,13 @@ body {
 }
 
 .dashboard-header h1 {
-  font-size: 1.8rem;
-  margin-bottom: 0.3rem;
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
   color: #38bdf8;
 }
 
 .dashboard-header p {
-  font-size: 0.9rem;
+  font-size: 1.1rem;
   color: #94a3b8;
 }
 
@@ -48,9 +48,9 @@ body {
 
 .search-input {
   flex: 1;
-  padding: 0.75rem 1rem;
-  font-size: 1rem;
-  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  font-size: 1.15rem;
+  border-radius: 10px;
   border: 1px solid #334155;
   background-color: #0f172a;
   color: #ffffff;
@@ -62,10 +62,10 @@ body {
 }
 
 .search-btn {
-  padding: 0.75rem 1.25rem;
-  font-size: 1rem;
+  padding: 1rem 1.75rem;
+  font-size: 1.15rem;
   font-weight: 600;
-  border-radius: 8px;
+  border-radius: 10px;
   border: none;
   background-color: #38bdf8;
   color: #0f172a;
@@ -110,7 +110,7 @@ body {
   margin-bottom: 0.5rem;
 }
 
-/* --- NEW TOGGLE BUTTON STYLES --- */
+/* --- TOGGLE BUTTON STYLES --- */
 .unit-toggle-btn {
   background-color: #334155;
   color: #f8fafc;
@@ -178,7 +178,6 @@ body {
 }
 
 /* --- MODAL STYLES --- */
-
 .weather-card.clickable {
   cursor: pointer;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
